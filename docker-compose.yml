@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  sync-wordpress:
+    build: .
+    container_name: mundosamadry-sync
+    restart: always
+    volumes:
+      - ./token.json:/app/token.json
+      - ./credentials.json:/app/credentials.json
+      - ./service_account.json:/app/service_account.json
